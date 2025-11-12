@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compare Vehicles - AutoCompare</title>
+    <link rel="stylesheet" href="/css/compare.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="nav-brand">
+                    <h1><span class="brand-highlight">Auto</span>Compare</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="sedans.html" class="nav-link">Sedans</a></li>
+                    <li class="nav-item"><a href="suvs.html" class="nav-link">SUVs</a></li>
+                    <li class="nav-item"><a href="trucks.html" class="nav-link">Trucks</a></li>
+                    <li class="nav-item"><a href="luxury.html" class="nav-link">Luxury</a></li>
+                    <li class="nav-item"><a href="electric.html" class="nav-link">Electric</a></li>
+                    <li class="nav-item"><a href="sports.html" class="nav-link">Sports</a></li>
+                    <li class="nav-item"><a href="compare.html" class="nav-link active">Compare</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <div class="header-content">
+                <h1>Compare Vehicles</h1>
+                <p>Side-by-side comparison of your favorite cars</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="comparison-tools">
+        <div class="container">
+            <div class="tools-header">
+                <h2>Select Vehicles to Compare</h2>
+                <p>Choose up to 4 vehicles for detailed comparison</p>
+            </div>
+            
+            <div class="vehicle-selector">
+                <div class="selector-card">
+                    <div class="selector-placeholder">
+                        <i class="fas fa-plus"></i>
+                        <span>Add Vehicle</span>
+                    </div>
+                    <div class="vehicle-search">
+                        <input type="text" placeholder="Search vehicles...">
+                        <div class="search-results">
+                            <div class="search-item" data-vehicle="toyota-camry">
+                                <img src="https://via.placeholder.com/60x40" alt="Toyota Camry">
+                                <div class="vehicle-info">
+                                    <h4>Toyota Camry</h4>
+                                    <span>$25,845 - $35,845</span>
+                                </div>
+                            </div>
+                            <div class="search-item" data-vehicle="honda-accord">
+                                <img src="https://via.placeholder.com/60x40" alt="Honda Accord">
+                                <div class="vehicle-info">
+                                    <h4>Honda Accord</h4>
+                                    <span>$26,520 - $37,090</span>
+                                </div>
+                            </div>
+                            <div class="search-item" data-vehicle="ford-f150">
+                                <img src="https://via.placeholder.com/60x40" alt="Ford F-150">
+                                <div class="vehicle-info">
+                                    <h4>Ford F-150</h4>
+                                    <span>$33,695 - $84,855</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="selected-vehicles">
+                    <!-- Vehicles will be added here dynamically -->
+                </div>
+            </div>
+
+            <div class="comparison-controls">
+                <button class="btn-compare" disabled>Compare Vehicles</button>
+                <button class="btn-clear">Clear All</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="comparison-results">
+        <div class="container">
+            <div class="results-header">
+                <h2>Comparison Results</h2>
+                <div class="results-filter">
+                    <select id="categoryFilter">
+                        <option value="all">All Categories</option>
+                        <option value="performance">Performance</option>
+                        <option value="efficiency">Efficiency</option>
+                        <option value="safety">Safety</option>
+                        <option value="comfort">Comfort</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="comparison-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Specification</th>
+                            <th>
+                                <div class="vehicle-header">
+                                    <img src="https://via.placeholder.com/80x60" alt="Toyota Camry">
+                                    <h4>Toyota Camry</h4>
+                                    <span class="price">$25,845</span>
+                                </div>
+                            </th>
+                            <th>
+                                <div class="vehicle-header">
+                                    <img src="https://via.placeholder.com/80x60" alt="Honda Accord">
+                                    <h4>Honda Accord</h4>
+                                    <span class="price">$26,520</span>
+                                </div>
+                            </th>
+                            <th>
+                                <div class="vehicle-header">
+                                    <img src="https://via.placeholder.com/80x60" alt="Ford F-150">
+                                    <h4>Ford F-150</h4>
+                                    <span class="price">$33,695</span>
+                                </div>
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="category-header">
+                            <td colspan="4">Performance</td>
+                        </tr>
+                        <tr>
+                            <td>Engine</td>
+                            <td>2.5L I4</td>
+                            <td>1.5L Turbo I4</td>
+                            <td>3.3L V6</td>
+                        </tr>
+                        <tr>
+                            <td>Horsepower</td>
+                            <td>203 HP</td>
+                            <td>192 HP</td>
+                            <td>290 HP</td>
+                        </tr>
+                        <tr>
+                            <td>0-60 mph</td>
+                            <td>7.9s</td>
+                            <td>7.2s</td>
+                            <td>7.1s</td>
+                        </tr>
+                        <tr>
+                            <td>Transmission</td>
+                            <td>8-Speed Auto</td>
+                            <td>CVT</td>
+                            <td>10-Speed Auto</td>
+                        </tr>
+
+                        <tr class="category-header">
+                            <td colspan="4">Efficiency</td>
+                        </tr>
+                        <tr>
+                            <td>MPG (City)</td>
+                            <td>28</td>
+                            <td>30</td>
+                            <td>20</td>
+                        </tr>
+                        <tr>
+                            <td>MPG (Highway)</td>
+                            <td>39</td>
+                            <td>38</td>
+                            <td>24</td>
+                        </tr>
+                        <tr>
+                            <td>Fuel Tank</td>
+                            <td>15.8 gal</td>
+                            <td>14.8 gal</td>
+                            <td>23.0 gal</td>
+                        </tr>
+
+                        <tr class="category-header">
+                            <td colspan="4">Dimensions</td>
+                        </tr>
+                        <tr>
+                            <td>Length</td>
+                            <td>192.1 in</td>
+                            <td>192.2 in</td>
+                            <td>231.7 in</td>
+                        </tr>
+                        <tr>
+                            <td>Width</td>
+                            <td>72.4 in</td>
+                            <td>73.3 in</td>
+                            <td>79.9 in</td>
+                        </tr>
+                        <tr>
+                            <td>Height</td>
+                            <td>56.9 in</td>
+                            <td>57.1 in</td>
+                            <td>77.2 in</td>
+                        </tr>
+                        <tr>
+                            <td>Cargo Space</td>
+                            <td>15.1 cu ft</td>
+                            <td>16.7 cu ft</td>
+                            <td>52.8 cu ft</td>
+                        </tr>
+
+                        <tr class="category-header">
+                            <td colspan="4">Safety & Features</td>
+                        </tr>
+                        <tr>
+                            <td>Safety Rating</td>
+                            <td>5/5 Stars</td>
+                            <td>5/5 Stars</td>
+                            <td>5/5 Stars</td>
+                        </tr>
+                        <tr>
+                            <td>Apple CarPlay</td>
+                            <td><i class="fas fa-check"></i></td>
+                            <td><i class="fas fa-check"></i></td>
+                            <td><i class="fas fa-check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Android Auto</td>
+                            <td><i class="fas fa-check"></i></td>
+                            <td><i class="fas fa-check"></i></td>
+                            <td><i class="fas fa-check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Lane Keep Assist</td>
+                            <td><i class="fas fa-check"></i></td>
+                            <td><i class="fas fa-check"></i></td>
+                            <td><i class="fas fa-check"></i></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="comparison-summary">
+                <div class="summary-card">
+                    <h3>Best for Fuel Economy</h3>
+                    <div class="winner">
+                        <img src="https://via.placeholder.com/60x40" alt="Honda Accord">
+                        <h4>Honda Accord</h4>
+                        <span>30 MPG City / 38 MPG Highway</span>
+                    </div>
+                </div>
+                <div class="summary-card">
+                    <h3>Best for Towing</h3>
+                    <div class="winner">
+                        <img src="https://via.placeholder.com/60x40" alt="Ford F-150">
+                        <h4>Ford F-150</h4>
+                        <span>Up to 13,000 lbs towing</span>
+                    </div>
+                </div>
+                <div class="summary-card">
+                    <h3>Best Value</h3>
+                    <div class="winner">
+                        <img src="https://via.placeholder.com/60x40" alt="Toyota Camry">
+                        <h4>Toyota Camry</h4>
+                        <span>Lowest starting price</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="save-comparison">
+        <div class="container">
+            <div class="save-content">
+                <h3>Save This Comparison</h3>
+                <p>Keep this comparison for future reference or share with others</p>
+                <div class="save-actions">
+                    <button class="btn-save">
+                        <i class="fas fa-download"></i>
+                        Export as PDF
+                    </button>
+                    <button class="btn-share">
+                        <i class="fas fa-share-alt"></i>
+                        Share Comparison
+                    </button>
+                    <button class="btn-email">
+                        <i class="fas fa-envelope"></i>
+                        Email Results
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AutoCompare</h3>
+                    <p>Your trusted source for car comparisons since 2010.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Vehicle Types</h4>
+                    <ul>
+                        <li><a href="sedans.html">Sedans</a></li>
+                        <li><a href="suvs.html">SUVs</a></li>
+                        <li><a href="trucks.html">Trucks</a></li>
+                        <li><a href="luxury.html">Luxury</a></li>
+                        <li><a href="electric.html">Electric</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="reviews.html">Car Reviews</a></li>
+                        <li><a href="#">Buying Guide</a></li>
+                        <li><a href="#">Financing</a></li>
+                        <li><a href="#">Insurance</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Privacy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 AutoCompare. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/compare.js"></script>
+</body>
+</html>

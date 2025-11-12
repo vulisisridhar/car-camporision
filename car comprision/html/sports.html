@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports Cars Comparison - AutoCompare</title>
+    <link rel="stylesheet" href="/css/sports.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="nav-brand">
+                    <h1><span class="brand-highlight">Auto</span>Compare</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="sedans.html" class="nav-link">Sedans</a></li>
+                    <li class="nav-item"><a href="suvs.html" class="nav-link">SUVs</a></li>
+                    <li class="nav-item"><a href="trucks.html" class="nav-link">Trucks</a></li>
+                    <li class="nav-item"><a href="luxury.html" class="nav-link">Luxury</a></li>
+                    <li class="nav-item"><a href="electric.html" class="nav-link">Electric</a></li>
+                    <li class="nav-item"><a href="sports.html" class="nav-link active">Sports</a></li>
+                    <li class="nav-item"><a href="compare.html" class="nav-link compare-btn">Compare</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <div class="header-content">
+                <h1>Sports Cars</h1>
+                <p>Unleash performance, precision, and pure driving excitement</p>
+                <div class="header-stats">
+                    <div class="stat">
+                        <span class="number">0-60</span>
+                        <span class="label">Under 4s</span>
+                    </div>
+                    <div class="stat">
+                        <span class="number">Top Speed</span>
+                        <span class="label">150+ mph</span>
+                    </div>
+                    <div class="stat">
+                        <span class="number">Track Ready</span>
+                        <span class="label">Performance</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="categories-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Sports Car Categories</h2>
+                <p>Find your perfect performance machine</p>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Sports Coupes</h3>
+                    <p>Perfect balance of performance and daily usability</p>
+                    <ul>
+                        <li>BMW M4</li>
+                        <li>Chevrolet Camaro</li>
+                        <li>Ford Mustang</li>
+                        <li>Nissan Z</li>
+                    </ul>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-tachometer-alt"></i>
+                    </div>
+                    <h3>Super Cars</h3>
+                    <p>Extreme performance and exotic design</p>
+                    <ul>
+                        <li>Porsche 911</li>
+                        <li>Chevrolet Corvette</li>
+                        <li>Audi R8</li>
+                        <li>McLaren 720S</li>
+                    </ul>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-flag-checkered"></i>
+                    </div>
+                    <h3>Track Specials</h3>
+                    <p>Race-bred machines for circuit performance</p>
+                    <ul>
+                        <li>Porsche 911 GT3</li>
+                        <li>Chevrolet Camaro ZL1 1LE</li>
+                        <li>BMW M4 CSL</li>
+                        <li>Ford Mustang Shelby GT500</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="models-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Performance Models</h2>
+                <p>Compare the most exciting sports cars available</p>
+            </div>
+
+            <div class="models-filter">
+                <button class="filter-btn active" data-category="all">All Sports</button>
+                <button class="filter-btn" data-category="coupe">Sports Coupes</button>
+                <button class="filter-btn" data-category="super">Super Cars</button>
+                <button class="filter-btn" data-category="track">Track Specials</button>
+            </div>
+
+            <div class="models-grid">
+                <div class="model-card" data-category="coupe">
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Chevrolet Corvette">
+                        <div class="model-badge">Best Value</div>
+                    </div>
+                    <div class="model-content">
+                        <h3>Chevrolet Corvette</h3>
+                        <div class="model-specs">
+                            <div class="spec">
+                                <i class="fas fa-tachometer-alt"></i>
+                                <span>2.9s 0-60</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-horse-head"></i>
+                                <span>490-670 HP</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-bolt"></i>
+                                <span>194 mph</span>
+                            </div>
+                        </div>
+                        <div class="model-price">$65,900 - $120,000</div>
+                        <p class="model-description">Mid-engine American supercar with exceptional performance at an accessible price.</p>
+                        <div class="model-features">
+                            <span>Mid-Engine</span>
+                            <span>Z51 Package</span>
+                            <span>Magnetic Ride</span>
+                        </div>
+                        <div class="model-actions">
+                            <button class="btn-compare">Compare</button>
+                            <button class="btn-details">Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="model-card" data-category="super">
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Porsche 911">
+                        <div class="model-badge">Iconic</div>
+                    </div>
+                    <div class="model-content">
+                        <h3>Porsche 911</h3>
+                        <div class="model-specs">
+                            <div class="spec">
+                                <i class="fas fa-tachometer-alt"></i>
+                                <span>3.2-2.6s 0-60</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-horse-head"></i>
+                                <span>379-640 HP</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-bolt"></i>
+                                <span>191-205 mph</span>
+                            </div>
+                        </div>
+                        <div class="model-price">$107,550 - $230,000</div>
+                        <p class="model-description">The benchmark for sports cars with timeless design and precision engineering.</p>
+                        <div class="model-features">
+                            <span>Rear Engine</span>
+                            <span>PDK Transmission</span>
+                            <span>Premium Interior</span>
+                        </div>
+                        <div class="model-actions">
+                            <button class="btn-compare">Compare</button>
+                            <button class="btn-details">Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="model-card" data-category="coupe">
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Ford Mustang">
+                    </div>
+                    <div class="model-content">
+                        <h3>Ford Mustang</h3>
+                        <div class="model-specs">
+                            <div class="spec">
+                                <i class="fas fa-tachometer-alt"></i>
+                                <span>3.3-5.8s 0-60</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-horse-head"></i>
+                                <span>310-760 HP</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-bolt"></i>
+                                <span>155-180 mph</span>
+                            </div>
+                        </div>
+                        <div class="model-price">$28,365 - $84,355</div>
+                        <p class="model-description">American muscle with modern technology and legendary performance heritage.</p>
+                        <div class="model-features">
+                            <span>V8 Power</span>
+                            <span>Track Apps</span>
+                            <span>Customizable</span>
+                        </div>
+                        <div class="model-actions">
+                            <button class="btn-compare">Compare</button>
+                            <button class="btn-details">Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="model-card" data-category="track">
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="BMW M4">
+                    </div>
+                    <div class="model-content">
+                        <h3>BMW M4</h3>
+                        <div class="model-specs">
+                            <div class="spec">
+                                <i class="fas fa-tachometer-alt"></i>
+                                <span>3.8s 0-60</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-horse-head"></i>
+                                <span>473-543 HP</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-bolt"></i>
+                                <span>180 mph</span>
+                            </div>
+                        </div>
+                        <div class="model-price">$73,295 - $108,000</div>
+                        <p class="model-description">German precision with track-focused performance and luxury amenities.</p>
+                        <div class="model-features">
+                            <span>S58 Engine</span>
+                            <span>M xDrive</span>
+                            <span>Carbon Package</span>
+                        </div>
+                        <div class="model-actions">
+                            <button class="btn-compare">Compare</button>
+                            <button class="btn-details">Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="performance-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Performance Comparison</h2>
+                <p>See how these sports cars stack up on the track</p>
+            </div>
+            <div class="performance-grid">
+                <div class="performance-card">
+                    <h3>Acceleration</h3>
+                    <div class="performance-bars">
+                        <div class="bar-item">
+                            <span>Corvette</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 95%"></div>
+                            </div>
+                            <span>2.9s</span>
+                        </div>
+                        <div class="bar-item">
+                            <span>Porsche 911</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 90%"></div>
+                            </div>
+                            <span>3.2s</span>
+                        </div>
+                        <div class="bar-item">
+                            <span>Mustang GT500</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 85%"></div>
+                            </div>
+                            <span>3.3s</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="performance-card">
+                    <h3>Top Speed</h3>
+                    <div class="performance-bars">
+                        <div class="bar-item">
+                            <span>Porsche 911 Turbo S</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 98%"></div>
+                            </div>
+                            <span>205 mph</span>
+                        </div>
+                        <div class="bar-item">
+                            <span>Corvette Z06</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 92%"></div>
+                            </div>
+                            <span>194 mph</span>
+                        </div>
+                        <div class="bar-item">
+                            <span>Mustang Shelby</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 85%"></div>
+                            </div>
+                            <span>180 mph</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="performance-card">
+                    <h3>Track Lap Times</h3>
+                    <div class="performance-bars">
+                        <div class="bar-item">
+                            <span>Porsche 911 GT3</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 100%"></div>
+                            </div>
+                            <span>7:12</span>
+                        </div>
+                        <div class="bar-item">
+                            <span>Corvette Z06</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 95%"></div>
+                            </div>
+                            <span>7:13</span>
+                        </div>
+                        <div class="bar-item">
+                            <span>BMW M4 CSL</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 90%"></div>
+                            </div>
+                            <span>7:20</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="buying-guide">
+        <div class="container">
+            <div class="guide-content">
+                <h2>Sports Car Buying Guide</h2>
+                <p>Key considerations when choosing your performance vehicle</p>
+                <div class="guide-tips">
+                    <div class="tip">
+                        <i class="fas fa-road"></i>
+                        <h4>Intended Use</h4>
+                        <p>Consider whether you'll use it for daily driving, weekend fun, or track days</p>
+                    </div>
+                    <div class="tip">
+                        <i class="fas fa-tools"></i>
+                        <h4>Maintenance Costs</h4>
+                        <p>Performance vehicles often have higher maintenance and insurance costs</p>
+                    </div>
+                    <div class="tip">
+                        <i class="fas fa-gas-pump"></i>
+                        <h4>Fuel Economy</h4>
+                        <p>High-performance engines typically have lower fuel efficiency</p>
+                    </div>
+                    <div class="tip">
+                        <i class="fas fa-couch"></i>
+                        <h4>Comfort vs Performance</h4>
+                        <p>Balance track-focused stiffness with daily driving comfort</p>
+                    </div>
+                </div>
+                <a href="compare.html" class="cta-button">Compare Sports Cars</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AutoCompare</h3>
+                    <p>Your trusted source for car comparisons since 2010.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Vehicle Types</h4>
+                    <ul>
+                        <li><a href="sedans.html">Sedans</a></li>
+                        <li><a href="suvs.html">SUVs</a></li>
+                        <li><a href="trucks.html">Trucks</a></li>
+                        <li><a href="luxury.html">Luxury</a></li>
+                        <li><a href="electric.html">Electric</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="reviews.html">Car Reviews</a></li>
+                        <li><a href="#">Buying Guide</a></li>
+                        <li><a href="#">Financing</a></li>
+                        <li><a href="#">Insurance</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Privacy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 AutoCompare. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/sports.js"></script>
+</body>
+</html>

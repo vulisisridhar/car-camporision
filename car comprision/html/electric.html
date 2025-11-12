@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electric Vehicles Comparison - AutoCompare</title>
+    <link rel="stylesheet" href="/css/eletric.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="nav-brand">
+                    <h1><span class="brand-highlight">Auto</span>Compare</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="sedans.html" class="nav-link">Sedans</a></li>
+                    <li class="nav-item"><a href="suvs.html" class="nav-link">SUVs</a></li>
+                    <li class="nav-item"><a href="trucks.html" class="nav-link">Trucks</a></li>
+                    <li class="nav-item"><a href="luxury.html" class="nav-link">Luxury</a></li>
+                    <li class="nav-item"><a href="electric.html" class="nav-link active">Electric</a></li>
+                    <li class="nav-item"><a href="compare.html" class="nav-link compare-btn">Compare</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <div class="header-content">
+                <h1>Electric Vehicles</h1>
+                <p>Zero emissions, instant torque, and cutting-edge technology</p>
+                <div class="header-stats">
+                    <div class="stat">
+                        <span class="number">300+</span>
+                        <span class="label">Mile Range</span>
+                    </div>
+                    <div class="stat">
+                        <span class="number">30min</span>
+                        <span class="label">Fast Charge</span>
+                    </div>
+                    <div class="stat">
+                        <span class="number">$7,500</span>
+                        <span class="label">Tax Credit</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="ev-benefits">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose Electric?</h2>
+                <p>Discover the advantages of electric vehicle ownership</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <i class="fas fa-bolt"></i>
+                    <h3>Instant Torque</h3>
+                    <p>Immediate acceleration and smooth, quiet operation</p>
+                </div>
+                <div class="benefit-card">
+                    <i class="fas fa-gas-pump"></i>
+                    <h3>Low Operating Cost</h3>
+                    <p>Save on fuel and maintenance compared to gas vehicles</p>
+                </div>
+                <div class="benefit-card">
+                    <i class="fas fa-leaf"></i>
+                    <h3>Zero Emissions</h3>
+                    <p>Drive clean with no tailpipe emissions</p>
+                </div>
+                <div class="benefit-card">
+                    <i class="fas fa-home"></i>
+                    <h3>Home Charging</h3>
+                    <p>Wake up to a full "tank" every morning</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="models-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Popular EV Models</h2>
+                <p>Compare the latest electric vehicles</p>
+            </div>
+
+            <div class="models-filter">
+                <button class="filter-btn active" data-range="all">All Ranges</button>
+                <button class="filter-btn" data-range="300">300+ Miles</button>
+                <button class="filter-btn" data-range="250">250-299 Miles</button>
+                <button class="filter-btn" data-range="200">Under 250 Miles</button>
+            </div>
+
+            <div class="models-grid">
+                <div class="model-card" data-range="300">
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1560958089-b8a1929cea89?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1171&q=80" alt="Tesla Model 3">
+                        <div class="model-badge">Best Seller</div>
+                    </div>
+                    <div class="model-content">
+                        <h3>Tesla Model 3</h3>
+                        <div class="model-specs">
+                            <div class="spec">
+                                <i class="fas fa-bolt"></i>
+                                <span>272-358 mi</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-tachometer-alt"></i>
+                                <span>3.1-5.8s 0-60</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-charging-station"></i>
+                                <span>250kW</span>
+                            </div>
+                        </div>
+                        <div class="model-price">$42,990 - $53,990</div>
+                        <p class="model-description">Popular electric sedan with impressive range and cutting-edge technology.</p>
+                        <div class="model-features">
+                            <span>Autopilot</span>
+                            <span>Supercharging</span>
+                            <span>Premium Interior</span>
+                        </div>
+                        <div class="model-actions">
+                            <button class="btn-compare">Compare</button>
+                            <button class="btn-details">Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="model-card" data-range="300">
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1593941707882-a5bba5331f6a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Ford Mustang Mach-E">
+                        <div class="model-badge">Editor's Choice</div>
+                    </div>
+                    <div class="model-content">
+                        <h3>Ford Mustang Mach-E</h3>
+                        <div class="model-specs">
+                            <div class="spec">
+                                <i class="fas fa-bolt"></i>
+                                <span>224-312 mi</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-tachometer-alt"></i>
+                                <span>3.5-6.1s 0-60</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-charging-station"></i>
+                                <span>150kW</span>
+                            </div>
+                        </div>
+                        <div class="model-price">$42,995 - $69,995</div>
+                        <p class="model-description">Sporty electric SUV with Mustang-inspired design and performance.</p>
+                        <div class="model-features">
+                            <span>BlueCruise</span>
+                            <span>Panoramic Roof</span>
+                            <span>GT Performance</span>
+                        </div>
+                        <div class="model-actions">
+                            <button class="btn-compare">Compare</button>
+                            <button class="btn-details">Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="model-card" data-range="250">
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Hyundai Ioniq 5">
+                    </div>
+                    <div class="model-content">
+                        <h3>Hyundai Ioniq 5</h3>
+                        <div class="model-specs">
+                            <div class="spec">
+                                <i class="fas fa-bolt"></i>
+                                <span>220-303 mi</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-tachometer-alt"></i>
+                                <span>4.5-7.4s 0-60</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-charging-station"></i>
+                                <span>350kW</span>
+                            </div>
+                        </div>
+                        <div class="model-price">$41,450 - $56,500</div>
+                        <p class="model-description">Futuristic design with ultra-fast charging and spacious interior.</p>
+                        <div class="model-features">
+                            <span>Vehicle-to-Load</span>
+                            <span>Solar Roof</span>
+                            <span>AR HUD</span>
+                        </div>
+                        <div class="model-actions">
+                            <button class="btn-compare">Compare</button>
+                            <button class="btn-details">Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="model-card" data-range="300">
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Kia EV6">
+                    </div>
+                    <div class="model-content">
+                        <h3>Kia EV6</h3>
+                        <div class="model-specs">
+                            <div class="spec">
+                                <i class="fas fa-bolt"></i>
+                                <span>232-310 mi</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-tachometer-alt"></i>
+                                <span>3.5-7.2s 0-60</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-charging-station"></i>
+                                <span>350kW</span>
+                            </div>
+                        </div>
+                        <div class="model-price">$42,600 - $58,500</div>
+                        <p class="model-description">Sporty crossover with fast charging and available AWD.</p>
+                        <div class="model-features">
+                            <span>GT Performance</span>
+                            <span>Fast Charging</span>
+                            <span>Augmented Reality</span>
+                        </div>
+                        <div class="model-actions">
+                            <button class="btn-compare">Compare</button>
+                            <button class="btn-details">Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="charging-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Charging Infrastructure</h2>
+                <p>Everything you need to know about EV charging</p>
+            </div>
+            <div class="charging-grid">
+                <div class="charging-card">
+                    <i class="fas fa-home"></i>
+                    <h3>Level 1 Charging</h3>
+                    <p>120V outlet - 3-5 miles per hour</p>
+                    <span class="charging-time">8-20 hours</span>
+                </div>
+                <div class="charging-card">
+                    <i class="fas fa-bolt"></i>
+                    <h3>Level 2 Charging</h3>
+                    <p>240V outlet - 12-80 miles per hour</p>
+                    <span class="charging-time">4-8 hours</span>
+                </div>
+                <div class="charging-card">
+                    <i class="fas fa-rocket"></i>
+                    <h3>DC Fast Charging</h3>
+                    <p>Public stations - 180+ miles in 30min</p>
+                    <span class="charging-time">20-40 min</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="incentives-section">
+        <div class="container">
+            <div class="incentives-content">
+                <div class="incentives-text">
+                    <h2>EV Incentives & Savings</h2>
+                    <p>Take advantage of government incentives and lower operating costs</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Federal tax credit up to $7,500</li>
+                        <li><i class="fas fa-check"></i> State and local rebates</li>
+                        <li><i class="fas fa-check"></i> HOV lane access</li>
+                        <li><i class="fas fa-check"></i> Reduced maintenance costs</li>
+                        <li><i class="fas fa-check"></i> Lower fuel costs</li>
+                    </ul>
+                    <a href="#" class="cta-button">Calculate Your Savings</a>
+                </div>
+                <div class="incentives-image">
+                    <img src="https://images.unsplash.com/photo-1593941707882-a5bba5331f6a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="EV Charging">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AutoCompare</h3>
+                    <p>Your trusted source for car comparisons since 2010.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Vehicle Types</h4>
+                    <ul>
+                        <li><a href="sedans.html">Sedans</a></li>
+                        <li><a href="suvs.html">SUVs</a></li>
+                        <li><a href="trucks.html">Trucks</a></li>
+                        <li><a href="luxury.html">Luxury</a></li>
+                        <li><a href="electric.html">Electric</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="reviews.html">Car Reviews</a></li>
+                        <li><a href="#">Buying Guide</a></li>
+                        <li><a href="#">Financing</a></li>
+                        <li><a href="#">Insurance</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Privacy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 AutoCompare. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/electric.js"></script>
+</body>
+</html>

@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUV Vehicles Comparison - AutoCompare</title>
+    <link rel="stylesheet" href="/css/suvs.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="nav-brand">
+                    <h1><span class="brand-highlight">Auto</span>Compare</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="sedans.html" class="nav-link">Sedans</a></li>
+                    <li class="nav-item"><a href="suvs.html" class="nav-link active">SUVs</a></li>
+                    <li class="nav-item"><a href="trucks.html" class="nav-link">Trucks</a></li>
+                    <li class="nav-item"><a href="luxury.html" class="nav-link">Luxury</a></li>
+                    <li class="nav-item"><a href="electric.html" class="nav-link">Electric</a></li>
+                    <li class="nav-item"><a href="compare.html" class="nav-link compare-btn">Compare</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="header-content">
+                <h1>SUV Vehicles</h1>
+                <p>Discover the perfect SUV for your family adventures and daily commute</p>
+                <div class="header-stats">
+                    <div class="stat">
+                        <span class="number">85%</span>
+                        <span class="label">Family Choice</span>
+                    </div>
+                    <div class="stat">
+                        <span class="number">4.8/5</span>
+                        <span class="label">Safety Rating</span>
+                    </div>
+                    <div class="stat">
+                        <span class="number">150+</span>
+                        <span class="label">Models</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUV Categories -->
+    <section class="categories-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>SUV Categories</h2>
+                <p>Find the right size and type for your needs</p>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Compact SUVs</h3>
+                    <p>Perfect for city driving with great fuel economy</p>
+                    <ul>
+                        <li>Honda CR-V</li>
+                        <li>Toyota RAV4</li>
+                        <li>Ford Escape</li>
+                        <li>Mazda CX-5</li>
+                    </ul>
+                    <a href="#" class="category-link">View All <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Midsize SUVs</h3>
+                    <p>Spacious interiors with three-row seating options</p>
+                    <ul>
+                        <li>Ford Explorer</li>
+                        <li>Toyota Highlander</li>
+                        <li>Honda Pilot</li>
+                        <li>Chevrolet Traverse</li>
+                    </ul>
+                    <a href="#" class="category-link">View All <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h3>Full-Size SUVs</h3>
+                    <p>Maximum space and towing capability</p>
+                    <ul>
+                        <li>Chevrolet Suburban</li>
+                        <li>Ford Expedition</li>
+                        <li>Toyota Sequoia</li>
+                        <li>GMC Yukon</li>
+                    </ul>
+                    <a href="#" class="category-link">View All <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-luggage-cart"></i>
+                    </div>
+                    <h3>Luxury SUVs</h3>
+                    <p>Premium features and superior comfort</p>
+                    <ul>
+                        <li>BMW X5</li>
+                        <li>Mercedes GLE</li>
+                        <li>Audi Q7</li>
+                        <li>Lexus RX</li>
+                    </ul>
+                    <a href="#" class="category-link">View All <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Top SUV Models -->
+    <section class="models-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Top SUV Models</h2>
+                <p>Compare the most popular SUV models on the market</p>
+            </div>
+
+            <div class="models-filter">
+                <button class="filter-btn active" data-filter="all">All SUVs</button>
+                <button class="filter-btn" data-filter="compact">Compact</button>
+                <button class="filter-btn" data-filter="midsize">Midsize</button>
+                <button class="filter-btn" data-filter="fullsize">Full-Size</button>
+                <button class="filter-btn" data-filter="luxury">Luxury</button>
+            </div>
+
+            <div class="models-grid">
+                <!-- Toyota RAV4 -->
+                <div class="model-card" data-category="compact">
+                    <div class="model-header">
+                        <div class="model-image">
+                            <img src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1169&q=80" alt="Toyota RAV4">
+                        </div>
+                        <div class="model-badges">
+                            <span class="badge best-seller">Best Seller</span>
+                            <span class="badge category">Compact</span>
+                        </div>
+                    </div>
+                    <div class="model-content">
+                        <h3>Toyota RAV4</h3>
+                        <div class="model-price">$27,575 - $38,180</div>
+                        <div class="model-specs">
+                            <div class="spec">
+                                <i class="fas fa-gas-pump"></i>
+                                <span>27/35 MPG</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-horse-head"></i>
+                                <span>203 HP</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-users"></i>
+                                <span>5 Seats</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-snowplow"></i>
+                                <span>1,500 lbs</span>
+                            </div>
+                        </div>
+                        <div class="model-features">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li>Toyota Safety Sense 2.5+</li>
+                                <li>Available Hybrid Model</li>
+                                <li>Apple CarPlay & Android Auto</li>
+                                <li>Available AWD</li>
+                            </ul>
+                        </div>
+                        <div class="model-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-text">4.7/5 (2,340 reviews)</span>
+                        </div>
+                        <div class="model-actions">
+                            <button class="btn-compare"><i class="fas fa-balance-scale"></i> Compare</button>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Honda CR-V -->
+                <div class="model-card" data-category="compact">
+                    <div class="model-header">
+                        <div class="model-image">
+                            <img src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1169&q=80" alt="Honda CR-V">
+                        </div>
+                        <div class="model-badges">
+                            <span class="badge editor-choice">Editor's Choice</span>
+                            <span class="badge category">Compact</span>
+                        </div>
+                    </div>
+                    <div class="model-content">
+                        <h3>Honda CR-V</h3>
+                        <div class="model-price">$28,345 - $39,785</div>
+                        <div class="model-specs">
+                            <div class="spec">
+                                <i class="fas fa-gas-pump"></i>
+                                <span>28/34 MPG</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-horse-head"></i>
+                                <span>190 HP</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-users"></i>
+                                <span>5 Seats</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-snowplow"></i>
+                                <span>1,500 lbs</span>
+                            </div>
+                        </div>
+                        <div class="model-features">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li>Honda Sensing Suite</li>
+                                <li>Spacious Interior</li>
+                                <li>Turbocharged Engine</li>
+                                <li>Available Hybrid</li>
+                            </ul>
+                        </div>
+                        <div class="model-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-text">4.9/5 (1,890 reviews)</span>
+                        </div>
+                        <div class="model-actions">
+                            <button class="btn-compare"><i class="fas fa-balance-scale"></i> Compare</button>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ford Explorer -->
+                <div class="model-card" data-category="midsize">
+                    <div class="model-header">
+                        <div class="model-image">
+                            <img src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1169&q=80" alt="Ford Explorer">
+                        </div>
+                        <div class="model-badges">
+                            <span class="badge popular">Most Popular</span>
+                            <span class="badge category">Midsize</span>
+                        </div>
+                    </div>
+                    <div class="model-content">
+                        <h3>Ford Explorer</h3>
+                        <div class="model-price">$36,760 - $59,160</div>
+                        <div class="model-specs">
+                            <div class="spec">
+                                <i class="fas fa-gas-pump"></i>
+                                <span>21/28 MPG</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-horse-head"></i>
+                                <span>300 HP</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-users"></i>
+                                <span>7 Seats</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-snowplow"></i>
+                                <span>5,600 lbs</span>
+                            </div>
+                        </div>
+                        <div class="model-features">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li>SYNC 4 Infotainment</li>
+                                <li>Available ST Performance</li>
+                                <li>Three-Row Seating</li>
+                                <li>Advanced AWD System</li>
+                            </ul>
+                        </div>
+                        <div class="model-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-text">4.6/5 (3,120 reviews)</span>
+                        </div>
+                        <div class="model-actions">
+                            <button class="btn-compare"><i class="fas fa-balance-scale"></i> Compare</button>
+                            <button class="btn-details">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- More SUV models would continue here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Section -->
+    <section class="comparison-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>SUV Comparison</h2>
+                <p>See how top SUVs compare across key categories</p>
+            </div>
+
+            <div class="comparison-grid">
+                <div class="comparison-category">
+                    <h3>Performance</h3>
+                    <div class="comparison-bars">
+                        <div class="bar-item">
+                            <span class="bar-label">Toyota RAV4</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 85%"></div>
+                            </div>
+                            <span class="bar-value">85%</span>
+                        </div>
+                        <div class="bar-item">
+                            <span class="bar-label">Honda CR-V</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 88%"></div>
+                            </div>
+                            <span class="bar-value">88%</span>
+                        </div>
+                        <div class="bar-item">
+                            <span class="bar-label">Ford Explorer</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 92%"></div>
+                            </div>
+                            <span class="bar-value">92%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="comparison-category">
+                    <h3>Safety</h3>
+                    <div class="comparison-bars">
+                        <div class="bar-item">
+                            <span class="bar-label">Toyota RAV4</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 95%"></div>
+                            </div>
+                            <span class="bar-value">95%</span>
+                        </div>
+                        <div class="bar-item">
+                            <span class="bar-label">Honda CR-V</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 94%"></div>
+                            </div>
+                            <span class="bar-value">94%</span>
+                        </div>
+                        <div class="bar-item">
+                            <span class="bar-label">Ford Explorer</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 91%"></div>
+                            </div>
+                            <span class="bar-value">91%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="comparison-category">
+                    <h3>Comfort</h3>
+                    <div class="comparison-bars">
+                        <div class="bar-item">
+                            <span class="bar-label">Toyota RAV4</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 82%"></div>
+                            </div>
+                            <span class="bar-value">82%</span>
+                        </div>
+                        <div class="bar-item">
+                            <span class="bar-label">Honda CR-V</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 90%"></div>
+                            </div>
+                            <span class="bar-value">90%</span>
+                        </div>
+                        <div class="bar-item">
+                            <span class="bar-label">Ford Explorer</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 89%"></div>
+                            </div>
+                            <span class="bar-value">89%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Buying Guide -->
+    <section class="buying-guide">
+        <div class="container">
+            <div class="guide-header">
+                <h2>SUV Buying Guide</h2>
+                <p>Everything you need to know before buying an SUV</p>
+            </div>
+            <div class="guide-content">
+                <div class="guide-step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Determine Your Needs</h3>
+                        <p>Consider passenger capacity, cargo space, towing requirements, and typical driving conditions.</p>
+                    </div>
+                </div>
+                <div class="guide-step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Set Your Budget</h3>
+                        <p>Factor in purchase price, fuel costs, insurance, maintenance, and potential resale value.</p>
+                    </div>
+                </div>
+                <div class="guide-step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Compare Features</h3>
+                        <p>Look for safety ratings, technology features, fuel economy, and warranty coverage.</p>
+                    </div>
+                </div>
+                <div class="guide-step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Test Drive</h3>
+                        <p>Experience the vehicle's handling, comfort, and features firsthand before making a decision.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AutoCompare</h3>
+                    <p>Your trusted source for car comparisons since 2010. We help millions of users find their perfect vehicle every year.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Vehicle Types</h4>
+                    <ul>
+                        <li><a href="sedans.html">Sedans</a></li>
+                        <li><a href="suvs.html">SUVs</a></li>
+                        <li><a href="trucks.html">Trucks</a></li>
+                        <li><a href="luxury.html">Luxury Vehicles</a></li>
+                        <li><a href="electric.html">Electric Vehicles</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="reviews.html">Car Reviews</a></li>
+                        <li><a href="#">Buying Guide</a></li>
+                        <li><a href="#">Financing Calculator</a></li>
+                        <li><a href="#">Insurance Quotes</a></li>
+                        <li><a href="#">Maintenance Tips</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 AutoCompare. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/suvs.js"></script>
+</body>
+</html>

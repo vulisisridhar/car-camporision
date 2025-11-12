@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Truck Vehicles Comparison - AutoCompare</title>
+    <link rel="stylesheet" href="/css/trucks.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="nav-brand">
+                    <h1><span class="brand-highlight">Auto</span>Compare</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="sedans.html" class="nav-link">Sedans</a></li>
+                    <li class="nav-item"><a href="suvs.html" class="nav-link">SUVs</a></li>
+                    <li class="nav-item"><a href="trucks.html" class="nav-link active">Trucks</a></li>
+                    <li class="nav-item"><a href="luxury.html" class="nav-link">Luxury</a></li>
+                    <li class="nav-item"><a href="electric.html" class="nav-link">Electric</a></li>
+                    <li class="nav-item"><a href="compare.html" class="nav-link compare-btn">Compare</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="header-content">
+                <h1>Truck Vehicles</h1>
+                <p>Powerful workhorses built for towing, hauling, and adventure</p>
+                <div class="header-features">
+                    <div class="feature">
+                        <i class="fas fa-weight-hanging"></i>
+                        <span>Heavy Duty</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-snowplow"></i>
+                        <span>High Towing</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-mountain"></i>
+                        <span>Off-Road Ready</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Truck Categories -->
+    <section class="categories-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Truck Categories</h2>
+                <p>Find the right truck for your work and lifestyle needs</p>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1506197603050-40c2035edec9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Light Duty Trucks">
+                    </div>
+                    <div class="category-content">
+                        <h3>Light Duty</h3>
+                        <p>Perfect for daily driving and light hauling</p>
+                        <ul>
+                            <li>Ford F-150</li>
+                            <li>Chevrolet Silverado 1500</li>
+                            <li>Ram 1500</li>
+                            <li>Toyota Tundra</li>
+                        </ul>
+                        <div class="category-stats">
+                            <div class="stat">
+                                <span class="value">Up to 13,000 lbs</span>
+                                <span class="label">Towing</span>
+                            </div>
+                            <div class="stat">
+                                <span class="value">Up to 3,300 lbs</span>
+                                <span class="label">Payload</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1580273917197-8dcd7a2f962d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Heavy Duty Trucks">
+                    </div>
+                    <div class="category-content">
+                        <h3>Heavy Duty</h3>
+                        <p>Built for serious towing and commercial use</p>
+                        <ul>
+                            <li>Ford F-250/F-350</li>
+                            <li>Chevrolet Silverado 2500/3500</li>
+                            <li>Ram 2500/3500</li>
+                            <li>GMC Sierra HD</li>
+                        </ul>
+                        <div class="category-stats">
+                            <div class="stat">
+                                <span class="value">Up to 37,000 lbs</span>
+                                <span class="label">Towing</span>
+                            </div>
+                            <div class="stat">
+                                <span class="value">Up to 7,500 lbs</span>
+                                <span class="label">Payload</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1570733577525-d1c783d8ded7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Off-Road Trucks">
+                    </div>
+                    <div class="category-content">
+                        <h3>Off-Road</h3>
+                        <p>Specialized for adventure and rough terrain</p>
+                        <ul>
+                            <li>Ford F-150 Raptor</li>
+                            <li>Ram 1500 TRX</li>
+                            <li>Chevrolet Colorado ZR2</li>
+                            <li>Toyota Tacoma TRD Pro</li>
+                        </ul>
+                        <div class="category-stats">
+                            <div class="stat">
+                                <span class="value">Off-Road Suspension</span>
+                                <span class="label">Special Features</span>
+                            </div>
+                            <div class="stat">
+                                <span class="value">All-Terrain Tires</span>
+                                <span class="label">Equipment</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Top Truck Models -->
+    <section class="models-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Top Truck Models</h2>
+                <p>Compare the most capable and popular trucks available</p>
+            </div>
+
+            <div class="models-filter">
+                <div class="filter-group">
+                    <label>Filter by:</label>
+                    <select id="truckType">
+                        <option value="all">All Types</option>
+                        <option value="light">Light Duty</option>
+                        <option value="heavy">Heavy Duty</option>
+                        <option value="offroad">Off-Road</option>
+                    </select>
+                    <select id="priceRange">
+                        <option value="all">All Prices</option>
+                        <option value="under40">Under $40,000</option>
+                        <option value="40-60">$40,000 - $60,000</option>
+                        <option value="over60">Over $60,000</option>
+                    </select>
+                </div>
+                <div class="sort-group">
+                    <label>Sort by:</label>
+                    <select id="sortBy">
+                        <option value="popular">Most Popular</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="towing">Towing Capacity</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="models-grid">
+                <!-- Ford F-150 -->
+                <div class="model-card" data-type="light" data-price="over60">
+                    <div class="model-header">
+                        <div class="model-image">
+                            <img src="https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Ford F-150">
+                        </div>
+                        <div class="model-badges">
+                            <span class="badge best-seller">Best Seller</span>
+                            <span class="badge category">Light Duty</span>
+                        </div>
+                        <div class="model-quick-specs">
+                            <div class="quick-spec">
+                                <i class="fas fa-snowplow"></i>
+                                <span>13,000 lbs</span>
+                            </div>
+                            <div class="quick-spec">
+                                <i class="fas fa-weight-hanging"></i>
+                                <span>3,250 lbs</span>
+                            </div>
+                            <div class="quick-spec">
+                                <i class="fas fa-horse-head"></i>
+                                <span>400 HP</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="model-content">
+                        <div class="model-title">
+                            <h3>Ford F-150</h3>
+                            <div class="model-year">2023</div>
+                        </div>
+                        <div class="model-price">$33,695 - $84,855</div>
+                        <div class="model-description">
+                            America's best-selling truck with innovative features and powerful engine options.
+                        </div>
+                        <div class="model-features">
+                            <div class="feature-highlight">
+                                <i class="fas fa-bolt"></i>
+                                <span>Available Hybrid</span>
+                            </div>
+                            <div class="feature-highlight">
+                                <i class="fas fa-tools"></i>
+                                <span>Pro Power Onboard</span>
+                            </div>
+                        </div>
+                        <div class="model-specs-detailed">
+                            <div class="spec-row">
+                                <span class="spec-label">Engine Options:</span>
+                                <span class="spec-value">3.3L V6, 2.7L EcoBoost, 5.0L V8, 3.5L PowerBoost Hybrid</span>
+                            </div>
+                            <div class="spec-row">
+                                <span class="spec-label">Max Towing:</span>
+                                <span class="spec-value">Up to 14,000 lbs</span>
+                            </div>
+                            <div class="spec-row">
+                                <span class="spec-label">Max Payload:</span>
+                                <span class="spec-value">Up to 3,325 lbs</span>
+                            </div>
+                            <div class="spec-row">
+                                <span class="spec-label">Bed Length:</span>
+                                <span class="spec-value">5.5' - 8'</span>
+                            </div>
+                        </div>
+                        <div class="model-rating">
+                            <div class="rating-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span class="rating-text">4.7/5</span>
+                            </div>
+                            <div class="rating-source">2,450 reviews</div>
+                        </div>
+                        <div class="model-actions">
+                            <button class="btn-compare" data-model="Ford F-150">
+                                <i class="fas fa-balance-scale"></i>
+                                Add to Compare
+                            </button>
+                            <button class="btn-details">
+                                <i class="fas fa-search"></i>
+                                View Details
+                            </button>
+                            <button class="btn-save">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chevrolet Silverado 1500 -->
+                <div class="model-card" data-type="light" data-price="40-60">
+                    <div class="model-header">
+                        <div class="model-image">
+                            <img src="https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Chevrolet Silverado 1500">
+                        </div>
+                        <div class="model-badges">
+                            <span class="badge value">Best Value</span>
+                            <span class="badge category">Light Duty</span>
+                        </div>
+                        <div class="model-quick-specs">
+                            <div class="quick-spec">
+                                <i class="fas fa-snowplow"></i>
+                                <span>13,300 lbs</span>
+                            </div>
+                            <div class="quick-spec">
+                                <i class="fas fa-weight-hanging"></i>
+                                <span>2,280 lbs</span>
+                            </div>
+                            <div class="quick-spec">
+                                <i class="fas fa-horse-head"></i>
+                                <span>355 HP</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="model-content">
+                        <div class="model-title">
+                            <h3>Chevrolet Silverado 1500</h3>
+                            <div class="model-year">2023</div>
+                        </div>
+                        <div class="model-price">$35,600 - $62,900</div>
+                        <div class="model-description">
+                            Strong towing capacity with comfortable interior and advanced safety features.
+                        </div>
+                        <div class="model-features">
+                            <div class="feature-highlight">
+                                <i class="fas fa-gas-pump"></i>
+                                <span>Diesel Available</span>
+                            </div>
+                            <div class="feature-highlight">
+                                <i class="fas fa-film"></i>
+                                <span>Multi-Flex Tailgate</span>
+                            </div>
+                        </div>
+                        <div class="model-specs-detailed">
+                            <div class="spec-row">
+                                <span class="spec-label">Engine Options:</span>
+                                <span class="spec-value">2.7L Turbo, 5.3L V8, 6.2L V8, 3.0L Duramax Diesel</span>
+                            </div>
+                            <div class="spec-row">
+                                <span class="spec-label">Max Towing:</span>
+                                <span class="spec-value">Up to 13,300 lbs</span>
+                            </div>
+                            <div class="spec-row">
+                                <span class="spec-label">Max Payload:</span>
+                                <span class="spec-value">Up to 2,280 lbs</span>
+                            </div>
+                            <div class="spec-row">
+                                <span class="spec-label">Bed Length:</span>
+                                <span class="spec-value">5'8" - 8'</span>
+                            </div>
+                        </div>
+                        <div class="model-rating">
+                            <div class="rating-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span class="rating-text">4.8/5</span>
+                            </div>
+                            <div class="rating-source">1,890 reviews</div>
+                        </div>
+                        <div class="model-actions">
+                            <button class="btn-compare" data-model="Chevrolet Silverado 1500">
+                                <i class="fas fa-balance-scale"></i>
+                                Add to Compare
+                            </button>
+                            <button class="btn-details">
+                                <i class="fas fa-search"></i>
+                                View Details
+                            </button>
+                            <button class="btn-save">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ram 1500 -->
+                <div class="model-card" data-type="light" data-price="over60">
+                    <div class="model-header">
+                        <div class="model-image">
+                            <img src="https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Ram 1500">
+                        </div>
+                        <div class="model-badges">
+                            <span class="badge luxury">Most Luxurious</span>
+                            <span class="badge category">Light Duty</span>
+                        </div>
+                        <div class="model-quick-specs">
+                            <div class="quick-spec">
+                                <i class="fas fa-snowplow"></i>
+                                <span>12,750 lbs</span>
+                            </div>
+                            <div class="quick-spec">
+                                <i class="fas fa-weight-hanging"></i>
+                                <span>2,300 lbs</span>
+                            </div>
+                            <div class="quick-spec">
+                                <i class="fas fa-horse-head"></i>
+                                <span>395 HP</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="model-content">
+                        <div class="model-title">
+                            <h3>Ram 1500</h3>
+                            <div class="model-year">2023</div>
+                        </div>
+                        <div class="model-price">$37,800 - $71,790</div>
+                        <div class="model-description">
+                            Luxurious interior with smooth ride quality and impressive towing capabilities.
+                        </div>
+                        <div class="model-features">
+                            <div class="feature-highlight">
+                                <i class="fas fa-couch"></i>
+                                <span>Air Suspension</span>
+                            </div>
+                            <div class="feature-highlight">
+                                <i class="fas fa-tv"></i>
+                                <span>12" Touchscreen</span>
+                            </div>
+                        </div>
+                        <div class="model-specs-detailed">
+                            <div class="spec-row">
+                                <span class="spec-label">Engine Options:</span>
+                                <span class="spec-value">3.6L V6, 5.7L V8, 3.0L EcoDiesel</span>
+                            </div>
+                            <div class="spec-row">
+                                <span class="spec-label">Max Towing:</span>
+                                <span class="spec-value">Up to 12,750 lbs</span>
+                            </div>
+                            <div class="spec-row">
+                                <span class="spec-label">Max Payload:</span>
+                                <span class="spec-value">Up to 2,300 lbs</span>
+                            </div>
+                            <div class="spec-row">
+                                <span class="spec-label">Bed Length:</span>
+                                <span class="spec-value">5'7" - 6'4"</span>
+                            </div>
+                        </div>
+                        <div class="model-rating">
+                            <div class="rating-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span class="rating-text">4.6/5</span>
+                            </div>
+                            <div class="rating-source">1,670 reviews</div>
+                        </div>
+                        <div class="model-actions">
+                            <button class="btn-compare" data-model="Ram 1500">
+                                <i class="fas fa-balance-scale"></i>
+                                Add to Compare
+                            </button>
+                            <button class="btn-details">
+                                <i class="fas fa-search"></i>
+                                View Details
+                            </button>
+                            <button class="btn-save">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- More truck models would continue here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Truck Capabilities Comparison -->
+    <section class="capabilities-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Truck Capabilities Comparison</h2>
+                <p>See how top trucks perform in key capability metrics</p>
+            </div>
+            <div class="capabilities-grid">
+                <div class="capability-card">
+                    <div class="capability-icon">
+                        <i class="fas fa-snowplow"></i>
+                    </div>
+                    <h3>Towing Capacity</h3>
+                    <div class="capability-bars">
+                        <div class="bar-item">
+                            <span class="bar-label">Ford F-150</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 95%"></div>
+                            </div>
+                            <span class="bar-value">14,000 lbs</span>
+                        </div>
+                        <div class="bar-item">
+                            <span class="bar-label">Chevrolet Silverado</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 88%"></div>
+                            </div>
+                            <span class="bar-value">13,300 lbs</span>
+                        </div>
+                        <div class="bar-item">
+                            <span class="bar-label">Ram 1500</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 85%"></div>
+                            </div>
+                            <span class="bar-value">12,750 lbs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="capability-card">
+                    <div class="capability-icon">
+                        <i class="fas fa-weight-hanging"></i>
+                    </div>
+                    <h3>Payload Capacity</h3>
+                    <div class="capability-bars">
+                        <div class="bar-item">
+                            <span class="bar-label">Ford F-150</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 92%"></div>
+                            </div>
+                            <span class="bar-value">3,325 lbs</span>
+                        </div>
+                        <div class="bar-item">
+                            <span class="bar-label">Chevrolet Silverado</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 78%"></div>
+                            </div>
+                            <span class="bar-value">2,280 lbs</span>
+                        </div>
+                        <div class="bar-item">
+                            <span class="bar-label">Ram 1500</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 80%"></div>
+                            </div>
+                            <span class="bar-value">2,300 lbs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="capability-card">
+                    <div class="capability-icon">
+                        <i class="fas fa-gas-pump"></i>
+                    </div>
+                    <h3>Fuel Economy</h3>
+                    <div class="capability-bars">
+                        <div class="bar-item">
+                            <span class="bar-label">Ford F-150 Hybrid</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 90%"></div>
+                            </div>
+                            <span class="bar-value">25 MPG</span>
+                        </div>
+                        <div class="bar-item">
+                            <span class="bar-label">Chevrolet Diesel</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 88%"></div>
+                            </div>
+                            <span class="bar-value">23 MPG</span>
+                        </div>
+                        <div class="bar-item">
+                            <span class="bar-label">Ram EcoDiesel</span>
+                            <div class="bar-container">
+                                <div class="bar-fill" style="width: 86%"></div>
+                            </div>
+                            <span class="bar-value">22 MPG</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Truck Buying Guide -->
+    <section class="buying-guide">
+        <div class="container">
+            <div class="guide-header">
+                <h2>Truck Buying Guide</h2>
+                <p>Essential considerations when choosing your next truck</p>
+            </div>
+            <div class="guide-content">
+                <div class="guide-step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Determine Your Needs</h3>
+                        <p>Consider what you'll be using the truck for: daily commuting, heavy towing, off-road adventures, or work purposes.</p>
+                        <ul>
+                            <li>Calculate your typical towing and payload requirements</li>
+                            <li>Consider bed size and cab configuration</li>
+                            <li>Evaluate off-road capabilities if needed</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="guide-step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Choose the Right Size</h3>
+                        <p>Trucks come in various sizes from compact to heavy duty. Select based on your capability needs and parking constraints.</p>
+                        <ul>
+                            <li>Light Duty: Daily use and light hauling</li>
+                            <li>Heavy Duty: Commercial use and maximum towing</li>
+                            <li>Consider maneuverability in your environment</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="guide-step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Evaluate Engine Options</h3>
+                        <p>Modern trucks offer various engine types including gasoline, diesel, and hybrid options.</p>
+                        <ul>
+                            <li>Gasoline: Good balance of power and cost</li>
+                            <li>Diesel: Better torque and fuel economy for towing</li>
+                            <li>Hybrid: Improved fuel efficiency for daily driving</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="guide-step">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Consider Total Cost of Ownership</h3>
+                        <p>Look beyond the purchase price to fuel costs, insurance, maintenance, and resale value.</p>
+                        <ul>
+                            <li>Calculate estimated annual fuel costs</li>
+                            <li>Research maintenance schedules and costs</li>
+                            <li>Check historical resale values</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="guide-cta">
+                <a href="compare.html" class="cta-button">Compare Trucks Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AutoCompare</h3>
+                    <p>Your trusted source for car comparisons since 2010. We help millions of users find their perfect vehicle every year.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Vehicle Types</h4>
+                    <ul>
+                        <li><a href="sedans.html">Sedans</a></li>
+                        <li><a href="suvs.html">SUVs</a></li>
+                        <li><a href="trucks.html">Trucks</a></li>
+                        <li><a href="luxury.html">Luxury Vehicles</a></li>
+                        <li><a href="electric.html">Electric Vehicles</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="reviews.html">Car Reviews</a></li>
+                        <li><a href="#">Buying Guide</a></li>
+                        <li><a href="#">Financing Calculator</a></li>
+                        <li><a href="#">Insurance Quotes</a></li>
+                        <li><a href="#">Maintenance Tips</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 AutoCompare. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/trucks.js"></script>
+</body>
+</html>
